@@ -4,7 +4,7 @@ line 2
 line 3
 line 4
 base moved h human r2
-line 6
+base moved c comment r2
 line 7
 line 8
 line 9
