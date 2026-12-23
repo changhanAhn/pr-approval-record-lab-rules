@@ -3,7 +3,7 @@ line 1
 line 2
 line 3
 line 4
-base moved h human r2
+base moved m bot r2
 base moved c comment r2
 line 7
 line 8
