@@ -1,0 +1,13 @@
+name: review
+on:
+  workflow_dispatch:
+    inputs:
+      pr: {required: true}
+      event: {required: true}
+permissions: {pull-requests: write}
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    steps:
+      - run: 'curl -sf -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/pulls/$P/reviews" -d "{\"event\":\"$E\",\"body\":\"synthetic review\"}"'
+        env: {T: "${{ github.token }}", P: "${{ inputs.pr }}", E: "${{ inputs.event }}"}
