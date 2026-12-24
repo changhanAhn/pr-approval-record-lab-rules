@@ -1,7 +1,7 @@
 line 0
 line 1
 line 2
-line 3
+base moved, same file far away
 line 4
 line 5
 line 6
@@ -38,7 +38,7 @@ line 36
 line 37
 line 38
 line 39
-line 40
+changed in base
 line 41
 line 42
 line 43
