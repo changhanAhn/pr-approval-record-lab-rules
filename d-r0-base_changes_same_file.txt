@@ -1,7 +1,7 @@
 line 0
 line 1
 line 2
-line 3
+base moved, same file far away
 line 4
 line 5
 line 6

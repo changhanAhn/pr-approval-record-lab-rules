@@ -3,7 +3,7 @@ line 1
 line 2
 line 3
 line 4
-base moved w window r0
+base moved d bot r0
 base moved s240109 1
 base moved s240109 2
 line 8
